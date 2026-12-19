@@ -1,0 +1,29 @@
+# Ranking policies: applied after rank fusion. Tune these against eval/, not by feel.
+# Every value here is a placeholder until the eval set exists (decision 0005).
+
+filters:                      # hard filters, applied inside the store
+  exclude_status: [archived]
+
+boosts:                       # multiply a note's fused score
+  status:
+    active: 1.0
+    draft: 0.8
+  type:
+    decision: 1.0
+    normative: 1.0
+    descriptive: 1.0
+    event: 0.9
+    external: 0.8
+
+dampening:
+  superseded: 0.25            # a decision another note supersedes
+  review_overdue: 0.7         # normative note past review_by
+  unverified_days: 365        # descriptive note not verified for this long...
+  unverified_factor: 0.8      # ...gets this factor
+
+fusion:
+  rrf_k: 60
+  candidates_per_search: 50
+
+answer:
+  max_notes: 5

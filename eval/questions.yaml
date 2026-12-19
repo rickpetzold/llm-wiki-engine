@@ -1,0 +1,61 @@
+# Eval set: real questions about the vault and the note(s) that should answer them.
+# Aim for 20 to 30. Mix kinds: exact terms, paraphrases, German and English,
+# and questions where the right answer is the newer of two notes.
+
+- question: "What did I decide about compiling a wiki at ingest time?"
+  expected: ["Ideas/Search engine plus strong LLM.md"]   # the newer note, not the superseded one
+  tags: [supersedes, english]
+
+- question: "Wie organisiere ich meine Projekte?"
+  expected: ["Example/replace-me.md"]
+  tags: [german, paraphrase]
+
+- question: "人生的第二次开窍是什么？"
+  answer: "人生的第二次开窍是忘情，放弃对结果的控制，接纳自然发展，在我的人生轨道中，欢迎命运，感谢来过，允许离开"
+  expected: ["notes/misc/五次开窍"]
+  tags: [chinese, paraphrase]
+
+- question: "What shoes do I want to buy that can be used a life long?"
+  answer: "Red Wing Postman 101 US8.5 250, Red Wing Beckman 9422 US9 479, Red Wing Weekender"
+  expected: ["notes/misc/bifl - materialistic"]
+  tags: [english, list, exact]
+
+- question: "我去过重庆哪些有名的地方，可以记住的？"
+  answer: "解放碑，白象居，来福士，李子坝，下浩里，龙门浩，洪崖洞，重庆动物园，皇冠大扶梯，人民大礼堂，三峡博物馆"
+  expected: ["notes/misc/重庆"]
+  tags: [chinese, list]
+
+- question: "Was muss ich mitnehmen auf eine Berghüttenwanderung?"
+  answer: "Pass, Mobiles Netz, Kulturbeutel, Ohrstöpsel, Augenmaske, Hausschuhe, Medikation, Handtücher, Hüttenschlafsack, Müllbeutel, Wandersachen, Sonnenschutz, Wasser"
+  expected: ["notes/misc/Berghütte Checklist"]
+  tags: [german, list]
+
+- question: "What is the best career advice I have written down in my vault?"
+  answer: "If you excel at what you're doing, you will get the chance to excel at other things."
+  expected: ["notes/misc/The best career advice"]
+  tags: [english, exact]
+
+- question: "In meiner Eisbreche Toastmasters Rede, was war mein Thema?"
+  answer: "Resilienz ist, wenn Wind aus einer anderen Richtung bläst, als man gewohnt ist, und man weitermacht, statt einzuknicken. Toastmasters ist mein Ostwind."
+  expected: ["toastmaster Eisbrecher - 22. Juli 2026.md"]
+  tags: [german, exact]
+
+- question: "Wie lautet die Nummer der LMU Gerinnungsambulanz?"
+  answer: "+49 89 4400 57696 / 52293"
+  expected: ["notes/misc/blutung"]
+  tags: [german, exact]
+
+- question: "Was ist mein Ziel für mental health?"
+  answer: "Ich entwickle eine flexible und belastbare Identität (water), die sich aus meinen Werten, wiederholten Entscheidungen und meinem konkreten Verhalten ergibt - nicht aus Bildung, Werdegang, Außergewöhnlichkeit, Anerkennung, Körpereigenschaften, Materialismus, Status oder Geld."
+  expected: ["notes/misc/Gaining Mental Strength"]
+  tags: [german, mixed-language]
+
+- question: "Wer war meine Ansprechpartnerin für das Krankengeld im Jahr 2026 und wie lautet ihre Telefonnummer?"
+  answer: "Frau Hofstätter, 0711 6525 12007"
+  expected: ["notes/misc/krankengeld 2026"]
+  tags: [german, exact, date-scoped]
+
+- question: "Welche Symbole wollte ich mir im Jahr 2026 tättowieren?"
+  answer: "阴阳带水滴, 小风筝 🪁"
+  expected: ["notes/misc/tattoo 2026"]
+  tags: [german, chinese, mixed-language, date-scoped]
